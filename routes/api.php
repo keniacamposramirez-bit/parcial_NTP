@@ -2,6 +2,7 @@
 use App\Http\Controllers\Api\MarcaController;
 use App\Http\Controllers\Api\CategoriaController;
 use App\Http\Controllers\Api\ProveedorController;
+use App\Http\Controllers\Api\ProductoController;
 use App\Http\Controllers\Api\catalogos\CategoriasController;
 use App\Http\Controllers\auth\AuthenticationController;
 use App\Http\Controllers\auth\RolPermissionController;
@@ -46,6 +47,7 @@ Route::middleware('auth:api')->prefix('rol-permisos')->group(function () {
             Route::apiResource('marcas', MarcaController::class);
             Route::apiResource('categorias', CategoriaController::class);
             Route::apiResource('proveedores', ProveedorController::class);
+            Route::apiResource('productos', ProductoController::class);
 
         });
     });

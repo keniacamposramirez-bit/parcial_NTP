@@ -21,7 +21,7 @@ return new class extends Migration
             $table->foreignId('marca_id')->constrained('marcas')->onDelete('restrict');
             $table->foreignId('categoria_id')->constrained('categorias')->onDelete('restrict');
             $table->foreignId('proveedor_id')->constrained('proveedores')->onDelete('restrict');
-        
+            
             $table->boolean('estado')->default(true);
             $table->timestamps();
         });
